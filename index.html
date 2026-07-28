@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en-CA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Licensed electrician Ottawa — IMC Electric offers emergency electrician services, panel upgrades, EV charger installation, commercial electrical & whole home rewiring. ESA licensed. Call (613) 618-3477." />
+  <title>Licensed Electrician Ottawa | Emergency &amp; Commercial — IMC Electric</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { DEFAULT: '#0f172a', deep: '#1e3a8a' },
+            gold: { DEFAULT: '#f59e0b', light: '#fbbf24', dark: '#d97706' },
+            slate: { bg: '#f8fafc', muted: '#64748b', charcoal: '#334155' },
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/landing-mre.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Electrician",
+    "name": "IMC Electric — Installation & Maintenance Centre",
+    "description": "Licensed electrician and electrical contractors in Ottawa offering emergency service, panel upgrades, EV charging, and commercial electrical.",
+    "telephone": "+1-613-618-3477",
+    "email": "elkhalil86@gmail.com",
+    "url": "https://mahmoudelkhalill99-lab.github.io/Electrician-website-1/",
+    "areaServed": ["Ottawa", "Gatineau", "Kanata", "Nepean", "Orléans", "Glebe", "Westboro", "Vanier", "ByWard Market"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Ottawa", "addressRegion": "ON", "addressCountry": "CA" },
+    "sameAs": ["https://g.page/r/YOUR_GOOGLE_BUSINESS_ID"]
+  }
+  </script>
+</head>
+<body class="bg-slate-bg text-navy antialiased" data-booking-href="#booking">
+
+  <!-- Emergency bar — desktop; mobile uses sticky bar -->
+  <div class="bg-gold text-navy text-center text-xs sm:text-sm font-semibold py-2 px-4 hide-mobile">
+    24-Hour Emergency Electrician Ottawa —
+    <a href="tel:+16136183477" class="underline hover:no-underline font-bold">Call (613) 618-3477</a>
+  </div>
+
+  <header id="site-header" class="fixed top-0 md:top-[36px] left-0 right-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-[72px]">
+        <a href="index.html" class="flex-shrink-0">
+          <span class="block text-lg sm:text-xl font-bold text-navy">IMC Electric</span>
+          <span class="block text-[10px] sm:text-xs text-slate-muted uppercase tracking-wide">Installation &amp; Maintenance Centre</span>
+        </a>
+        <nav class="hidden xl:flex items-center gap-4 2xl:gap-5" aria-label="Main navigation">
+          <a href="services/residential.html" class="text-sm font-medium text-slate-charcoal hover:text-gold">Residential</a>
+          <a href="services/commercial.html" class="text-sm font-medium text-slate-charcoal hover:text-gold">Commercial</a>
+          <a href="#about" class="text-sm font-medium text-slate-charcoal hover:text-gold">About Us</a>
+          <a href="#why-us" class="text-sm font-medium text-slate-charcoal hover:text-gold">Why Us</a>
+          <div class="nav-dropdown">
+            <button class="nav-dropdown-btn text-sm font-medium text-slate-charcoal hover:text-gold flex items-center gap-1" aria-expanded="false">Areas ▾</button>
+            <div class="nav-dropdown-menu">
+              <a href="areas/ottawa.html">Ottawa &amp; Downtown</a>
+              <a href="areas/kanata.html">Kanata</a>
+              <a href="areas/nepean.html">Nepean</a>
+              <a href="areas/orleans.html">Orléans</a>
+              <a href="areas/glebe-westboro.html">Glebe &amp; Westboro</a>
+              <a href="areas/gatineau.html">Gatineau, QC</a>
+              <a href="areas/index.html">All Areas →</a>
+            </div>
+          </div>
+          <a href="#reviews" class="text-sm font-medium text-slate-charcoal hover:text-gold">Reviews</a>
+          <a href="#booking" class="text-sm font-bold text-navy hover:text-gold">Easy Online Booking</a>
+          <a href="services/emergency.html" class="text-sm font-medium text-red-600 hover:text-red-700">Emergency</a>
+        </nav>
+        <a href="tel:+16136183477" class="hidden lg:inline-flex items-center gap-2 bg-gold hover:bg-gold-dark text-navy font-semibold text-sm px-5 py-2.5 rounded-lg btn-primary">
+          Call Now: (613) 618-3477
+        </a>
+        <button id="menu-toggle" class="xl:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5" aria-label="Open menu" aria-expanded="false">
+          <span class="hamburger-line block w-6 h-0.5 bg-navy rounded-full"></span>
+          <span class="hamburger-line block w-6 h-0.5 bg-navy rounded-full"></span>
+          <span class="hamburger-line block w-6 h-0.5 bg-navy rounded-full"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="menu-backdrop" class="fixed inset-0 bg-navy/60 z-40 xl:hidden opacity-0 invisible transition-all"></div>
+  <nav id="mobile-menu" class="fixed top-0 right-0 bottom-0 w-[min(320px,85vw)] bg-white z-50 xl:hidden shadow-2xl flex flex-col translate-x-full transition-transform" aria-label="Mobile navigation">
+    <div class="flex items-center justify-between px-6 h-16 border-b">
+      <span class="font-bold text-navy">IMC Electric</span>
+      <button id="menu-close" class="w-10 h-10 flex items-center justify-center" aria-label="Close menu">✕</button>
+    </div>
+    <div class="flex-1 overflow-y-auto px-6 py-6 flex flex-col gap-1">
+      <p class="text-xs font-bold uppercase text-slate-muted px-4 pt-2">Services</p>
+      <a href="services/residential.html" class="mobile-nav-link py-2 px-4 font-medium rounded-lg hover:bg-slate-bg">Residential</a>
+      <a href="services/commercial.html" class="mobile-nav-link py-2 px-4 font-medium rounded-lg hover:bg-slate-bg">Commercial</a>
+      <a href="services/ev-modern.html" class="mobile-nav-link py-2 px-4 font-medium rounded-lg hover:bg-slate-bg">EV &amp; Modern</a>
+      <a href="services/emergency.html" class="mobile-nav-link py-2 px-4 font-medium text-red-600 rounded-lg hover:bg-red-50">Emergency</a>
+      <p class="text-xs font-bold uppercase text-slate-muted px-4 pt-4">Areas Served</p>
+      <a href="areas/ottawa.html" class="mobile-nav-link py-2 px-4 font-medium rounded-lg hover:bg-slate-bg">Ottawa</a>
+      <a href="areas/gatineau.html" class="mobile-nav-link py-2 px-4 font-medium rounded-lg hover:bg-slate-bg">Gatineau</a>
+      <a href="areas/index.html" class="mobile-nav-link py-2 px-4 font-medium rounded-lg hover:bg-slate-bg">All Areas</a>
+      <a href="#booking" class="mobile-nav-link py-3 px-4 font-medium rounded-lg hover:bg-slate-bg">Book Online</a>
+      <a href="#quote" class="mobile-nav-link py-3 px-4 font-medium rounded-lg hover:bg-slate-bg">Get a Quote</a>
+    </div>
+    <div class="px-6 pb-8">
+      <a href="tel:+16136183477" class="flex items-center justify-center w-full bg-gold text-navy font-semibold py-3.5 rounded-lg">Call (613) 618-3477</a>
+    </div>
+  </nav>
+
+  <!-- Mobile sticky action bar (injected by components.js) -->
+  <div id="mobile-sticky-bar"></div>
+
+  <main class="pt-16 md:pt-[100px]">
+
+    <!-- Landing hero (Mr Electric–style layout, IMC branding) -->
+    <section class="landing-hero bg-white border-b border-gray-100" aria-labelledby="hero-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-14">
+        <div class="landing-hero-grid">
+          <div class="landing-hero-copy">
+            <p class="text-gold-dark text-xs font-bold uppercase tracking-widest mb-2" data-imc-tagline>Residential &amp; Commercial Electrical Services — IMC Electric</p>
+            <h1 id="hero-heading" class="text-2xl sm:text-4xl lg:text-[2.65rem] font-extrabold text-navy leading-tight mb-4" data-imc-hero-headline>
+              Our Residential &amp; Commercial Electrical Services
+            </h1>
+            <p class="text-slate-charcoal text-sm sm:text-base leading-relaxed mb-6 max-w-xl" data-imc-hero-intro></p>
+            <div class="landing-stats" aria-label="Customer rating summary" data-imc-rating-block>
+              <div class="landing-stats-stars text-gold text-lg sm:text-xl tracking-widest" aria-hidden="true">★★★★★</div>
+              <div class="landing-stats-meta landing-stats-meta--live hidden" data-imc-rating-live>
+                <p class="text-navy font-extrabold text-xl sm:text-2xl tabular-nums" data-imc-review-count></p>
+                <p class="text-[10px] sm:text-xs font-bold uppercase text-slate-muted tracking-wide">Customer Reviews</p>
+              </div>
+              <div class="landing-stats-rating landing-stats-meta--live hidden" data-imc-rating-live>
+                <p class="text-navy font-extrabold text-xl sm:text-2xl"><span data-imc-rating-value></span><span class="text-sm font-semibold text-slate-muted">/5</span></p>
+                <p class="text-[10px] sm:text-xs font-bold uppercase text-slate-muted tracking-wide">Rating</p>
+              </div>
+              <p class="landing-stats-pending text-sm text-slate-muted max-w-xs leading-relaxed" data-imc-rating-pending>
+                Google reviews will appear here once our Business Profile is live — same phone for bookings: <a href="tel:+16136183477" class="text-gold-dark font-semibold">(613) 618-3477</a>.
+              </p>
+            </div>
+            <a href="#offers" class="inline-flex mt-5 text-sm font-bold text-gold-dark hover:text-gold underline underline-offset-2">See offers &amp; details →</a>
+          </div>
+          <div class="landing-hero-media">
+            <div class="landing-hero-image-wrap">
+              <img src="images/projects/outdoor-panel-install.jpg" alt="Licensed electrician Ottawa — outdoor panel installation by IMC Electric" class="landing-hero-image" width="640" height="480" loading="eager" />
+            </div>
+            <aside class="landing-emergency-mini" aria-label="24/7 emergency electrician">
+              <p class="text-xs font-bold uppercase text-red-600 mb-1">24/7 Emergency · Ottawa &amp; Gatineau</p>
+              <a href="tel:+16136183477" class="text-lg font-extrabold text-navy hover:text-gold" data-imc-phone-display>(613) 618-3477</a>
+              <a href="services/emergency.html" class="text-xs font-semibold text-gold-dark mt-2 inline-block">When to call emergency →</a>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Primary offer strip -->
+    <section id="offers" class="offer-banner" aria-labelledby="offer-heading">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+        <div class="offer-banner-inner">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-gold-dark mb-1">Current Offer</p>
+            <h2 id="offer-heading" class="text-lg sm:text-2xl font-extrabold text-navy" data-imc-offer-title>Complimentary Electrical Safety Walkthrough</h2>
+            <p class="text-sm text-slate-charcoal mt-1" data-imc-offer-subtitle>With qualifying panel upgrades &amp; service change quotes</p>
+          </div>
+          <a href="#lead-book" class="btn-primary inline-flex justify-center items-center bg-gold hover:bg-gold-dark text-navy font-bold px-6 py-3 rounded-xl text-sm shrink-0">Claim Offer</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead capture + service type (top-of-page booking) -->
+    <section id="lead-book" class="section-pad-sm bg-slate-bg border-b border-gray-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lead-book-grid">
+          <div class="lead-book-aside">
+            <p class="text-xs font-bold uppercase text-slate-muted mb-3">Book Online</p>
+            <div class="lead-type-tabs" role="tablist" aria-label="Service type">
+              <button type="button" class="lead-type-tab active" role="tab" aria-selected="true" data-lead-type="residential">Residential</button>
+              <button type="button" class="lead-type-tab" role="tab" aria-selected="false" data-lead-type="commercial">Commercial</button>
+            </div>
+            <ul class="lead-type-benefits mt-6 space-y-2 text-sm text-slate-charcoal">
+              <li><span class="text-gold font-bold">✓</span> Upfront pricing before we start</li>
+              <li><span class="text-gold font-bold">✓</span> ESA-licensed Ottawa electricians</li>
+              <li><span class="text-gold font-bold">✓</span> Or pick a time in <a href="#booking" class="text-gold-dark font-semibold hover:underline">full calendar booking</a></li>
+            </ul>
+            <p class="mt-6 text-sm font-semibold text-navy">Prefer to talk?</p>
+            <a href="tel:+16136183477" class="text-xl font-extrabold text-gold-dark hover:text-gold" data-imc-phone-display>(613) 618-3477</a>
+          </div>
+          <div class="lead-book-form-wrap">
+            <form id="lead-form" action="https://formsubmit.co/elkhalil86@gmail.com" method="POST" class="lead-book-form">
+              <input type="hidden" name="_subject" value="IMC Electric — Online Booking Request (Homepage)" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="form_type" value="lead_book" />
+              <input type="hidden" name="service_type" id="lead-service-type" value="Residential" />
+              <div class="lead-form-grid">
+                <div class="contact-field"><label for="lead-first">First Name *</label><input id="lead-first" name="first_name" required autocomplete="given-name" /></div>
+                <div class="contact-field"><label for="lead-last">Last Name *</label><input id="lead-last" name="last_name" required autocomplete="family-name" /></div>
+                <div class="contact-field"><label for="lead-email">Email *</label><input id="lead-email" type="email" name="email" required autocomplete="email" /></div>
+                <div class="contact-field"><label for="lead-phone">Phone Number *</label><input id="lead-phone" type="tel" name="phone" required autocomplete="tel" /></div>
+                <div class="contact-field lead-form-span-2"><label for="lead-street">Street Address *</label><input id="lead-street" name="street_address" required autocomplete="street-address" /></div>
+                <div class="contact-field"><label for="lead-postal">Postal Code *</label><input id="lead-postal" name="postal_code" required autocomplete="postal-code" placeholder="K1A 0A1" pattern="[A-Za-z][0-9][A-Za-z][ -]?[0-9][A-Za-z][0-9]" /></div>
+                <div class="contact-field"><label for="lead-service">Service Needed</label>
+                  <select id="lead-service" name="service_needed">
+                    <option value="">Select (optional)</option>
+                    <option>Panel Upgrade</option><option>EV Charger</option><option>Lighting</option>
+                    <option>Emergency / Troubleshooting</option><option>Commercial Fit-Up</option><option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <label class="lead-sms-opt flex gap-2 items-start text-xs text-slate-muted mt-3">
+                <input type="checkbox" name="sms_opt_in" value="yes" class="mt-0.5" />
+                <span>Yes — you may text me appointment reminders about my request (standard message rates may apply).</span>
+              </label>
+              <p class="text-[11px] text-slate-muted mt-2 leading-relaxed">By submitting, you agree we may email you about this request. See our service area: Ottawa, Gatineau &amp; surrounding communities.</p>
+              <button type="submit" class="contact-submit contact-submit-gold mt-4">Submit and Continue</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREA MARQUEE — desktop only -->
+    <section class="bg-white border-y py-3 overflow-hidden hide-mobile" aria-label="Ottawa service areas">
+      <div class="marquee-track flex whitespace-nowrap">
+        <div class="flex gap-3 px-3 items-center">
+          <span class="text-xs font-bold uppercase text-slate-muted mr-2">Electrician Near Me — Ottawa Areas:</span>
+          <span class="area-tag">Ottawa</span><span class="area-tag">Downtown Core</span><span class="area-tag">ByWard Market</span>
+          <span class="area-tag">Bank Street</span><span class="area-tag">Glebe</span><span class="area-tag">Westboro</span>
+          <span class="area-tag">Vanier</span><span class="area-tag">Rockcliffe Park</span><span class="area-tag">Kanata</span>
+          <span class="area-tag">Nepean</span><span class="area-tag">Orléans</span><span class="area-tag">Gatineau</span>
+        </div>
+        <div class="flex gap-3 px-3 items-center" aria-hidden="true">
+          <span class="text-xs font-bold uppercase text-slate-muted mr-2">Electrician Near Me — Ottawa Areas:</span>
+          <span class="area-tag">Ottawa</span><span class="area-tag">Downtown Core</span><span class="area-tag">ByWard Market</span>
+          <span class="area-tag">Bank Street</span><span class="area-tag">Glebe</span><span class="area-tag">Westboro</span>
+          <span class="area-tag">Vanier</span><span class="area-tag">Rockcliffe Park</span><span class="area-tag">Kanata</span>
+          <span class="area-tag">Nepean</span><span class="area-tag">Orléans</span><span class="area-tag">Gatineau</span>
+        </div>
+      </div>
+    </section>
+
+
+<section id="services" class="section-pad bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-8 md:mb-10">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-navy mb-2 md:mb-3">How Can IMC Electric Help?</h2>
+      <p class="text-slate-muted text-sm">Licensed residential and commercial electrical services across Ottawa &amp; Gatineau.</p>
+    </div>
+    <div class="help-service-grid">
+      <a href="services/emergency.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🚨</span><span class="help-service-label">Emergency Service</span></a>
+      <a href="services/residential.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">⚡</span><span class="help-service-label">Electrical Repairs</span></a>
+      <a href="services/residential.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🔌</span><span class="help-service-label">Dedicated Circuits</span></a>
+      <a href="services/residential.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">💡</span><span class="help-service-label">Lighting</span></a>
+      <a href="services/ev-modern.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🚗</span><span class="help-service-label">EV Chargers</span></a>
+      <a href="services/ev-modern.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">📱</span><span class="help-service-label">Smart Devices</span></a>
+      <a href="services/commercial.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🏢</span><span class="help-service-label">Commercial Fit-Ups</span></a>
+      <a href="services/residential.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🛡️</span><span class="help-service-label">Smoke &amp; CO Detectors</span></a>
+      <a href="services/residential.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🌀</span><span class="help-service-label">Fans &amp; Ventilation</span></a>
+      <a href="services/residential.html" class="help-service-card"><span class="help-service-icon" aria-hidden="true">🔋</span><span class="help-service-label">Panel Upgrades</span></a>
+    </div>
+    <p class="text-center text-sm font-semibold text-slate-charcoal mt-8">Serving Ottawa, Gatineau &amp; the NCR — <a href="#locator" class="text-gold-dark hover:underline">find your area</a></p>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 max-w-5xl mx-auto mt-10 pt-10 border-t border-gray-100">
+      <a href="services/residential.html" class="service-tier-card bg-slate-bg rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 shadow-sm block">
+        <h3 class="text-sm sm:text-lg font-extrabold text-navy mb-1">Residential</h3>
+        <p class="text-slate-muted text-xs sm:text-sm leading-relaxed hide-mobile">Panel upgrades, rewiring, lighting.</p>
+        <span class="text-gold-dark font-bold text-xs sm:text-sm mt-2 inline-block">Learn More →</span>
+      </a>
+      <a href="services/commercial.html" class="service-tier-card bg-slate-bg rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 shadow-sm block">
+        <h3 class="text-sm sm:text-lg font-extrabold text-navy mb-1">Commercial</h3>
+        <p class="text-slate-muted text-xs sm:text-sm leading-relaxed hide-mobile">Fit-ups, restaurants, retail.</p>
+        <span class="text-gold-dark font-bold text-xs sm:text-sm mt-2 inline-block">Learn More →</span>
+      </a>
+      <a href="services/ev-modern.html" class="service-tier-card bg-slate-bg rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 shadow-sm block">
+        <h3 class="text-sm sm:text-lg font-extrabold text-navy mb-1">EV &amp; Modern</h3>
+        <p class="text-slate-muted text-xs sm:text-sm leading-relaxed hide-mobile">Chargers, smart panels, backup.</p>
+        <span class="text-gold-dark font-bold text-xs sm:text-sm mt-2 inline-block">Learn More →</span>
+      </a>
+      <a href="services/emergency.html" class="service-tier-card bg-red-50/50 rounded-xl sm:rounded-2xl p-4 sm:p-6 border-2 border-red-200 block">
+        <h3 class="text-sm sm:text-lg font-extrabold text-navy mb-1">Emergency</h3>
+        <p class="text-slate-muted text-xs sm:text-sm leading-relaxed hide-mobile">24/7 outage &amp; troubleshooting.</p>
+        <span class="text-red-600 font-bold text-xs sm:text-sm mt-2 inline-block">Learn More →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Services We Provide — expandable catalog -->
+<section id="service-catalog" class="section-pad bg-slate-bg border-t border-gray-100" aria-labelledby="service-catalog-heading">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 id="service-catalog-heading" class="text-2xl sm:text-3xl font-extrabold text-navy mb-6 text-center">Services We Provide</h2>
+    <div class="service-catalog-cards">
+      <a href="services/residential.html" class="service-catalog-card service-catalog-card--res">
+        <span class="service-catalog-card-label">Residential</span>
+        <span class="service-catalog-card-cta">View services →</span>
+      </a>
+      <a href="services/commercial.html" class="service-catalog-card service-catalog-card--com">
+        <span class="service-catalog-card-label">Commercial</span>
+        <span class="service-catalog-card-cta">View services →</span>
+      </a>
+    </div>
+    <div id="service-catalog-accordion" class="service-plus-list" role="list"></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="section-pad-sm lg:section-pad bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-6 md:mb-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-2">Book Online</h2>
+      <p class="text-slate-muted text-sm hide-mobile">Pick a month, tap a day, choose a time slot.</p>
+    </div>
+    <div class="max-w-2xl mx-auto">
+      <div id="busy-indicator" class="bg-slate-bg rounded-xl p-4 sm:p-6 border border-gray-200 mb-4">
+        <div class="flex justify-between items-center mb-2">
+          <span class="font-semibold text-navy text-sm">Schedule Load</span>
+          <span id="busy-label" class="text-xs sm:text-sm font-bold text-amber-600">Loading…</span>
+        </div>
+        <div class="h-2 sm:h-3 bg-gray-200 rounded-full overflow-hidden">
+          <div id="busy-meter" class="busy-meter-fill h-full bg-gold rounded-full" style="width:45%"></div>
+        </div>
+        <p id="busy-desc" class="text-xs text-slate-muted mt-2 hide-mobile"></p>
+      </div>
+      <div id="booking-calendar" class="cal-wrap"></div>
+
+      <p id="booking-hint" class="text-sm text-slate-muted text-center mt-4 px-2">
+        Tap a day, then choose a time — your details form will appear here.
+      </p>
+
+      <div id="booking-confirm-panel" class="booking-confirm-panel">
+        <form id="booking-form" action="https://formsubmit.co/elkhalil86@gmail.com" method="POST" class="bg-slate-bg rounded-xl p-4 sm:p-8 border-2 border-gold/40 mt-4">
+          <input type="hidden" name="_subject" value="IMC Electric — Online Booking Request" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="form_type" value="booking" />
+          <input type="hidden" id="booking-slot" name="selected_slot" value="" />
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 class="text-lg sm:text-xl font-bold text-navy">Confirm Appointment</h3>
+            <p id="selected-slot-display" class="text-xs sm:text-sm font-semibold text-gold-dark bg-gold/10 px-3 py-1 rounded-full"></p>
+          </div>
+          <div class="space-y-3 sm:space-y-4">
+            <div><label class="block text-sm font-semibold mb-1">Full Name *</label><input name="name" required class="form-input w-full px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border border-gray-200 text-sm" /></div>
+            <div><label class="block text-sm font-semibold mb-1">Email *</label><input type="email" name="email" required class="form-input w-full px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border border-gray-200 text-sm" /></div>
+            <div><label class="block text-sm font-semibold mb-1">Phone *</label><input type="tel" name="phone" required class="form-input w-full px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border border-gray-200 text-sm" /></div>
+            <div><label class="block text-sm font-semibold mb-1">Service Needed *</label>
+              <select name="service" required class="form-input w-full px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border border-gray-200 text-sm bg-white">
+                <option value="">Select service</option>
+                <option>Panel Upgrade</option><option>EV Charger Install</option><option>Commercial Fit-Up</option>
+                <option>Whole Home Rewire</option><option>Emergency / Troubleshooting</option><option>Other</option>
+              </select>
+            </div>
+            <div><label class="block text-sm font-semibold mb-1">Notes</label><textarea name="notes" rows="2" class="form-input w-full px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl border border-gray-200 text-sm" placeholder="Brief description…"></textarea></div>
+          </div>
+          <button type="submit" class="btn-primary w-full mt-4 sm:mt-6 bg-navy hover:bg-navy-deep text-white font-bold py-3 sm:py-4 rounded-xl text-sm">Submit Booking</button>
+          <p class="text-xs text-slate-muted text-center mt-3">Prefer to talk? <a href="tel:+16136183477" class="text-gold-dark font-semibold">Call (613) 618-3477</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE REVIEWS -->
+<section id="reviews" class="section-pad-sm bg-white border-y border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-6">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy">IMC Electric Customer Reviews</h2>
+        <p class="text-slate-muted text-sm mt-1">Real feedback from Ottawa &amp; Gatineau clients.</p>
+      </div>
+      <a href="#" class="text-sm font-bold text-gold-dark hover:text-gold" data-imc-gbp-link>View on Google →</a>
+    </div>
+    <div id="google-reviews-widget"></div>
+    <div id="reviews-carousel" class="reviews-carousel-wrap hidden" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- Done Right promise -->
+<section class="section-pad-sm bg-navy text-white" aria-labelledby="promise-heading">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="promise-grid">
+      <div>
+        <p class="text-gold text-xs font-bold uppercase tracking-widest mb-2">Service You Can Trust</p>
+        <h2 id="promise-heading" class="text-2xl sm:text-3xl font-extrabold mb-3" data-imc-promise-title>The IMC Done Right Commitment</h2>
+        <p class="text-blue-100/85 text-sm sm:text-base leading-relaxed max-w-xl" data-imc-promise-text></p>
+        <a href="#lead-book" class="inline-flex mt-5 bg-gold hover:bg-gold-dark text-navy font-bold px-6 py-3 rounded-xl text-sm">Easy Online Booking</a>
+      </div>
+      <div class="promise-visual rounded-2xl overflow-hidden border border-white/10 shadow-xl">
+        <img src="images/projects/new-build-panel-rough-in.jpg" alt="Electrician Ottawa reviewing panel rough-in — IMC Electric" class="w-full h-full object-cover min-h-[200px]" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Four service pillars -->
+<section class="section-pad bg-slate-bg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-2">Electrical Installation, Repair &amp; Upgrade Services</h2>
+      <p class="text-slate-muted text-sm">Transparent estimates, ESA-compliant work, and respectful service at your home or business.</p>
+    </div>
+    <div class="pillar-grid">
+      <article class="pillar-card">
+        <div class="pillar-icon" aria-hidden="true">🛡️</div>
+        <h3 class="text-lg font-extrabold text-navy mb-2">Electrical Safety Inspections</h3>
+        <p class="text-sm text-slate-muted leading-relaxed mb-3">Walkthroughs, panel assessments, and surge protection recommendations for Ottawa homes and small businesses.</p>
+        <a href="services/residential.html" class="text-sm font-bold text-gold-dark hover:text-gold">Learn more →</a>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-icon" aria-hidden="true">🔧</div>
+        <h3 class="text-lg font-extrabold text-navy mb-2">Timely Electrical Repairs</h3>
+        <p class="text-sm text-slate-muted leading-relaxed mb-3">Lighting faults, tripping breakers, outlet issues, and urgent troubleshooting — including 24/7 emergency dispatch.</p>
+        <a href="services/emergency.html" class="text-sm font-bold text-gold-dark hover:text-gold">Learn more →</a>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-icon" aria-hidden="true">🔌</div>
+        <h3 class="text-lg font-extrabold text-navy mb-2">Detailed Installation</h3>
+        <p class="text-sm text-slate-muted leading-relaxed mb-3">Panel upgrades, EVSE installs, dedicated circuits, and commercial rough-ins done with care and code compliance.</p>
+        <a href="services/ev-modern.html" class="text-sm font-bold text-gold-dark hover:text-gold">Learn more →</a>
+      </article>
+      <article class="pillar-card">
+        <div class="pillar-icon" aria-hidden="true">💡</div>
+        <h3 class="text-lg font-extrabold text-navy mb-2">Professional Lighting Upgrades</h3>
+        <p class="text-sm text-slate-muted leading-relaxed mb-3">Kitchen, bathroom, and commercial lighting — recessed, under-cabinet LED, and feature fixtures.</p>
+        <a href="services/residential.html" class="text-sm font-bold text-gold-dark hover:text-gold">Learn more →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Special offers -->
+<section id="special-offers" class="section-pad-sm bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-2 text-center">Special Offers on Electrical Services</h2>
+    <p class="text-slate-muted text-sm text-center mb-8 max-w-xl mx-auto">Mention the offer when you book. Terms apply — valid for IMC Electric service area only.</p>
+    <div class="offers-slider">
+      <button type="button" class="offers-nav offers-nav-prev" aria-label="Previous offer">‹</button>
+      <div class="offers-track-wrap">
+        <div id="offers-track" class="offers-track"></div>
+      </div>
+      <button type="button" class="offers-nav offers-nav-next" aria-label="Next offer">›</button>
+    </div>
+    <p class="text-center mt-6"><a href="#lead-book" class="text-sm font-bold text-gold-dark hover:underline">Claim an offer when you submit the form →</a></p>
+  </div>
+</section>
+
+<!-- Why choose -->
+<section id="why-us" class="section-pad bg-slate-bg border-t border-gray-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-8 text-center max-w-3xl mx-auto">Why Choose IMC Electric for Ottawa Electrical Services</h2>
+    <div class="why-grid">
+      <article class="why-card">
+        <h3 class="font-extrabold text-navy mb-2">Safety-First Approach</h3>
+        <p class="text-sm text-slate-muted leading-relaxed">We identify overloads, damaged devices, and panel issues before they become hazards — with ESA licensing on every job.</p>
+      </article>
+      <article class="why-card">
+        <h3 class="font-extrabold text-navy mb-2">Verified Local Professionals</h3>
+        <p class="text-sm text-slate-muted leading-relaxed">Master Electrician oversight, clear scopes, and workmanship you can show your inspector or property manager.</p>
+      </article>
+      <article class="why-card">
+        <h3 class="font-extrabold text-navy mb-2">Upfront, Competitive Pricing</h3>
+        <p class="text-sm text-slate-muted leading-relaxed">Quotes explain labour, materials, and permits where applicable — no surprise fees after we start.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Postal code locator -->
+<section id="locator" class="section-pad-sm bg-navy text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="locator-grid">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">Find an Electrician Near Me</h2>
+        <p class="text-blue-100/80 text-sm mb-4">Enter your postal code to see your IMC Electric service area page.</p>
+        <form id="postal-locator" class="locator-form flex flex-col sm:flex-row gap-2 max-w-md">
+          <label for="locator-postal" class="sr-only">Postal code</label>
+          <input id="locator-postal" type="text" inputmode="text" autocomplete="postal-code" placeholder="Postal code (e.g. K2P 1L4)" class="locator-input flex-1" />
+          <button type="submit" class="bg-gold hover:bg-gold-dark text-navy font-bold px-5 py-2.5 rounded-lg text-sm shrink-0">Find My Area</button>
+        </form>
+        <p id="locator-result" class="text-sm mt-3 text-gold-light hidden"></p>
+        <p class="text-sm mt-6 font-semibold">Or call us at <a href="tel:+16136183477" class="text-gold hover:underline" data-imc-phone-display>(613) 618-3477</a></p>
+      </div>
+      <div class="locator-map-teaser rounded-xl overflow-hidden border border-white/10">
+        <img src="images/projects/commercial-hex-led-lighting.jpg" alt="IMC Electric commercial project Ottawa" class="w-full h-48 sm:h-full object-cover" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ (main content) -->
+<section id="faq-main" class="section-pad bg-white">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-2 text-center">Frequently Asked Questions</h2>
+    <p class="text-slate-muted text-sm text-center mb-8">Answers about licensed electrical service in Ottawa &amp; Gatineau.</p>
+    <div class="faq-main-list space-y-2" id="faq-list-main">
+      <div class="faq-item faq-item-light overflow-hidden rounded-xl border border-gray-200 bg-slate-bg">
+        <button class="faq-trigger w-full flex justify-between items-center px-4 py-3 text-left font-semibold text-sm text-navy" aria-expanded="false">Why are my lights flickering?</button>
+        <div class="faq-panel px-4 pb-4"><p class="text-slate-muted text-sm leading-relaxed">Flickering often means loose connections, overloaded circuits, or panel issues. A licensed electrician should inspect the circuit and panel before damage or fire risk increases.</p></div>
+      </div>
+      <div class="faq-item faq-item-light overflow-hidden rounded-xl border border-gray-200 bg-slate-bg">
+        <button class="faq-trigger w-full flex justify-between items-center px-4 py-3 text-left font-semibold text-sm text-navy" aria-expanded="false">What electrical services does IMC Electric offer?</button>
+        <div class="faq-panel px-4 pb-4"><p class="text-slate-muted text-sm leading-relaxed">Residential and commercial work: panel upgrades, rewiring, lighting, EV chargers, fit-ups, and 24/7 emergency service. Explore our <a href="services/residential.html" class="text-gold-dark font-semibold">residential</a> and <a href="services/commercial.html" class="text-gold-dark font-semibold">commercial</a> pages.</p></div>
+      </div>
+      <div class="faq-item faq-item-light overflow-hidden rounded-xl border border-gray-200 bg-slate-bg">
+        <button class="faq-trigger w-full flex justify-between items-center px-4 py-3 text-left font-semibold text-sm text-navy" aria-expanded="false">Do you offer commercial electrician services?</button>
+        <div class="faq-panel px-4 pb-4"><p class="text-slate-muted text-sm leading-relaxed">Yes — tenant fit-ups, restaurants, retail, and maintenance contracts across Ottawa. Visit our <a href="services/commercial.html" class="text-gold-dark font-semibold">commercial services</a> page.</p></div>
+      </div>
+      <div class="faq-item faq-item-light overflow-hidden rounded-xl border border-gray-200 bg-slate-bg">
+        <button class="faq-trigger w-full flex justify-between items-center px-4 py-3 text-left font-semibold text-sm text-navy" aria-expanded="false">How do I know if my electrical panel needs an upgrade?</button>
+        <div class="faq-panel px-4 pb-4"><p class="text-slate-muted text-sm leading-relaxed">Frequent breaker trips, fuses, insufficient amperage for EV or HVAC, or an aging panel are common signs. We provide assessments and ESA-coordinated upgrades.</p></div>
+      </div>
+      <div class="faq-item faq-item-light overflow-hidden rounded-xl border border-gray-200 bg-slate-bg">
+        <button class="faq-trigger w-full flex justify-between items-center px-4 py-3 text-left font-semibold text-sm text-navy" aria-expanded="false">Why should I choose IMC Electric?</button>
+        <div class="faq-panel px-4 pb-4"><p class="text-slate-muted text-sm leading-relaxed">Licensed Ottawa electricians, upfront quotes, emergency availability, and a commitment to code-compliant work backed by our Done Right standard. <a href="#lead-book" class="text-gold-dark font-semibold">Request an appointment</a> or call <a href="tel:+16136183477" class="text-gold-dark font-semibold">(613) 618-3477</a>.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXECUTED PROJECTS -->
+<section id="projects" class="section-pad bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-navy mb-2 text-center">Our Work</h2>
+    <p class="text-slate-muted text-sm text-center mb-6 hide-mobile">Real completed jobs across Ottawa — panels, lighting, and code-compliant installs.</p>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6" id="projects-grid">
+      <figure class="project-card group">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/temp-power-pole.jpg" alt="Temporary power pole installation Ottawa — outdoor meter base and panel by IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Construction</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Temp Power Pole</p></figcaption>
+      </figure>
+      <figure class="project-card group">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/outdoor-panel-install.jpg" alt="Professional outdoor electrical panel installation Ottawa — IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Panel Install</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Outdoor Panel</p></figcaption>
+      </figure>
+      <figure class="project-card group">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/new-build-panel-rough-in.jpg" alt="New construction electrical panel rough-in Ottawa — IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">New Build</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Panel Rough-In</p></figcaption>
+      </figure>
+      <figure class="project-card group">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/temp-power-outlets.jpg" alt="Temporary construction GFCI outlets Ottawa — IMC Electric site power" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Site Power</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Temp GFCI Outlets</p></figcaption>
+      </figure>
+      <figure class="project-card group projects-more">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/bathroom-laser-layout.jpg" alt="Bathroom electrical laser layout Ottawa — IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Residential</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Bathroom Laser Layout</p></figcaption>
+      </figure>
+      <figure class="project-card group projects-more">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/under-cabinet-led-kitchen.jpg" alt="Under cabinet LED kitchen Ottawa — IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Kitchen</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Under-Cabinet LED</p></figcaption>
+      </figure>
+      <figure class="project-card group projects-more">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/commercial-hex-led-lighting.jpg" alt="Commercial hex LED lighting Ottawa — IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Commercial</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Hex LED Grid</p></figcaption>
+      </figure>
+      <figure class="project-card group projects-more">
+        <div class="rounded-xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/chandelier-install.jpg" alt="Chandelier installation Ottawa — IMC Electric" class="project-photo group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+        </div>
+        <figcaption class="mt-2 sm:mt-3"><span class="text-[10px] sm:text-xs font-bold text-gold uppercase">Specialty</span><p class="text-xs sm:text-sm font-semibold text-navy mt-0.5">Chandelier Install</p></figcaption>
+      </figure>
+    </div>
+    <div class="text-center mt-6">
+      <button type="button" id="projects-toggle" class="show-mobile-only text-gold-dark font-bold text-sm underline mb-4" aria-expanded="false">Show 4 more projects</button>
+      <a href="tel:+16136183477" class="btn-primary inline-flex items-center bg-gold hover:bg-gold-dark text-navy font-bold px-6 py-3 rounded-xl text-sm sm:text-base">Call (613) 618-3477</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE MAP — toggle to expand -->
+<section id="map" class="toggle-section toggle-section--gold">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <button type="button" class="embed-toggle section-toggle-bar w-full flex justify-between items-center text-left gap-4" data-target="map-panel" aria-expanded="false">
+      <h2 class="toggle-section-title">Service Area Map</h2>
+      <span class="embed-chevron toggle-section-action shrink-0">Open ▾</span>
+    </button>
+    <div id="map-panel" class="embed-panel toggle-section-panel">
+      <p class="text-slate-muted text-sm mb-4">Ottawa, Gatineau &amp; ~25-minute service radius.</p>
+      <div class="map-wrap shadow-sm max-w-3xl">
+        <iframe id="service-map" title="IMC Electric service area" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT — toggle to expand -->
+<section id="about" class="toggle-section toggle-section--white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <button type="button" class="embed-toggle section-toggle-bar w-full flex justify-between items-center text-left gap-4" data-target="about-panel" aria-expanded="true">
+      <h2 class="toggle-section-title">About IMC Electric</h2>
+      <span class="embed-chevron toggle-section-action shrink-0">Close ▴</span>
+    </button>
+    <div id="about-panel" class="embed-panel toggle-section-panel open">
+      <div class="grid lg:grid-cols-2 gap-6 items-center">
+        <div class="rounded-2xl overflow-hidden aspect-[4/3] border border-gray-200 shadow-sm">
+          <img src="images/projects/new-build-panel-rough-in.jpg" alt="IMC Electric Ottawa project" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="text-sm text-slate-charcoal space-y-3">
+          <p><strong>IMC</strong> — Installation &amp; Maintenance Centre. Master Electrician oversight on every job. Schools, restaurants, and homes across Ottawa.</p>
+          <p>High standards with open communication — ask us anything about your panel, EV charger, or timeline.</p>
+          <p class="font-semibold text-navy">Fully licensed electrical contractor · Ottawa &amp; Gatineau</p>
+          <a href="tel:+16136183477" class="inline-flex bg-gold text-navy font-bold px-5 py-2.5 rounded-xl text-sm">Call (613) 618-3477</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GET IN TOUCH — toggle to expand -->
+<section id="contact" class="toggle-section toggle-section--gold">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <button type="button" class="embed-toggle section-toggle-bar w-full flex justify-between items-center text-left gap-4" data-target="contact-quote-panel" aria-expanded="false">
+      <h2 class="toggle-section-title">Get in Touch</h2>
+      <span class="embed-chevron toggle-section-action shrink-0">Open ▾</span>
+    </button>
+    <div id="contact-quote-panel" class="embed-panel toggle-section-panel max-w-xl">
+      <div id="quote" class="contact-card">
+        <p class="text-slate-muted text-xs sm:text-sm px-4 pt-4 pb-0">Free quote — we reply by email.</p>
+        <form action="https://formsubmit.co/elkhalil86@gmail.com" method="POST" class="contact-form">
+          <input type="hidden" name="_subject" value="IMC Electric — Quote Request" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="form_type" value="quote" />
+          <div class="contact-form-grid">
+            <div class="contact-field"><label>Full Name *</label><input name="name" required autocomplete="name" /></div>
+            <div class="contact-field"><label>Email *</label><input type="email" name="email" required autocomplete="email" /></div>
+            <div class="contact-field"><label>Phone *</label><input type="tel" name="phone" required autocomplete="tel" /></div>
+            <div class="contact-field"><label>Project Type *</label>
+              <select name="project_type" required>
+                <option value="">Select type</option>
+                <option>Commercial Fit-Up</option><option>Residential Rewire</option><option>Service Upgrade</option>
+                <option>EV Charging</option><option>Subcontracting</option><option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="contact-field"><label>Message *</label><textarea name="message" required rows="3" placeholder="Describe your project…"></textarea></div>
+          <button type="submit" class="contact-submit contact-submit-gold">Submit Request</button>
+          <p class="contact-form-foot">Or call <a href="tel:+16136183477">(613) 618-3477</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEAVE A RATING — toggle to expand -->
+<section id="rating" class="toggle-section toggle-section--white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <button type="button" class="embed-toggle section-toggle-bar w-full flex justify-between items-center text-left gap-4" data-target="rating-panel" aria-expanded="false">
+      <h2 class="toggle-section-title">Leave a Rating</h2>
+      <span class="embed-chevron toggle-section-action shrink-0">Open ▾</span>
+    </button>
+    <div id="rating-panel" class="embed-panel toggle-section-panel max-w-xl">
+      <div class="contact-card">
+        <form id="rating-form" action="https://formsubmit.co/elkhalil86@gmail.com" method="POST" class="contact-form">
+          <input type="hidden" name="_subject" value="IMC Electric — Customer Rating" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="form_type" value="rating" />
+          <input type="hidden" id="rating-value" name="rating" value="" />
+          <div class="contact-field"><label>Your Name *</label><input name="customer_name" required autocomplete="name" /></div>
+          <div class="contact-field"><label>Electrician on Duty *</label>
+            <select id="electrician-select" name="electrician_on_duty" required>
+              <option value="">Select electrician</option>
+            </select>
+          </div>
+          <div class="contact-field"><label>Your Rating *</label>
+            <div id="star-rating" class="star-rating-row" role="group" aria-label="Star rating">
+              <button type="button" class="star-btn" data-value="1" aria-label="1 star">★</button>
+              <button type="button" class="star-btn" data-value="2" aria-label="2 stars">★</button>
+              <button type="button" class="star-btn" data-value="3" aria-label="3 stars">★</button>
+              <button type="button" class="star-btn" data-value="4" aria-label="4 stars">★</button>
+              <button type="button" class="star-btn" data-value="5" aria-label="5 stars">★</button>
+            </div>
+          </div>
+          <div class="contact-field"><label>Comments</label><textarea name="comments" rows="2" placeholder="Share your experience…"></textarea></div>
+          <button type="submit" class="contact-submit contact-submit-navy">Submit Rating</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Are you a licensed electrician in Ottawa?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. IMC Electric is fully ESA/ECRA licensed. We are electrical contractors Ottawa trusts for code-compliant work."}},
+    {"@type": "Question", "name": "Do you offer 24 hour emergency electrician service?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — emergency electrician Ottawa service for power outages and urgent electrical troubleshooting. Call (613) 618-3477."}},
+    {"@type": "Question", "name": "Do you install EV charging stations in Ottawa?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — Level 2 and commercial EV charging station installation with permits and load management."}}
+  ]
+}
+</script>
+
+  </main>
+
+  <!-- Footer booking (Mr Electric–style repeat CTA) -->
+  <section class="footer-lead-book bg-slate-bg border-t border-gray-200 py-10 lg:py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="lead-book-grid lead-book-grid--footer">
+        <div class="lead-book-aside">
+          <p class="text-xs font-bold uppercase text-slate-muted mb-2">Easy Online Booking</p>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-navy mb-3">Let us know how we can help today.</h2>
+          <p class="text-sm text-slate-muted">Same form as above — we respond by email to confirm your request.</p>
+          <a href="tel:+16136183477" class="inline-block mt-4 text-lg font-extrabold text-gold-dark" data-imc-phone-display>(613) 618-3477</a>
+        </div>
+        <div class="lead-book-form-wrap">
+          <form action="https://formsubmit.co/elkhalil86@gmail.com" method="POST" class="lead-book-form">
+            <input type="hidden" name="_subject" value="IMC Electric — Footer Booking Request" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="form_type" value="footer_lead" />
+            <div class="lead-form-grid">
+              <div class="contact-field"><label>First Name *</label><input name="first_name" required autocomplete="given-name" /></div>
+              <div class="contact-field"><label>Last Name *</label><input name="last_name" required autocomplete="family-name" /></div>
+              <div class="contact-field"><label>Email *</label><input type="email" name="email" required autocomplete="email" /></div>
+              <div class="contact-field"><label>Phone *</label><input type="tel" name="phone" required autocomplete="tel" /></div>
+              <div class="contact-field lead-form-span-2"><label>Street Address *</label><input name="street_address" required autocomplete="street-address" /></div>
+              <div class="contact-field"><label>Postal Code *</label><input name="postal_code" required autocomplete="postal-code" /></div>
+            </div>
+            <button type="submit" class="contact-submit contact-submit-gold mt-4">Submit and Continue</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="trust-strip"></div>
+
+  <footer class="bg-navy text-white py-8 lg:py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-10 mb-6 lg:mb-8">
+        <div class="col-span-2 lg:col-span-1">
+          <p class="text-lg lg:text-xl font-bold">IMC Electric</p>
+          <p class="text-xs text-blue-200/70 uppercase mt-1 mb-2 lg:mb-4">Installation &amp; Maintenance Centre</p>
+          <p class="text-xs lg:text-sm text-blue-100/60 hide-mobile">Licensed electrical contractors Ottawa &amp; Gatineau — 20+ years.</p>
+        </div>
+        <div>
+          <h3 class="text-gold text-xs lg:text-sm font-bold uppercase mb-2 lg:mb-3">Contact</h3>
+          <p class="text-xs lg:text-sm text-blue-100/80"><a href="tel:+16136183477" class="hover:text-gold" data-nap-phone>(613) 618-3477</a></p>
+          <p class="text-xs lg:text-sm text-blue-100/80 mt-1"><a href="mailto:elkhalil86@gmail.com" class="hover:text-gold break-all" data-nap-email>elkhalil86@gmail.com</a></p>
+        </div>
+        <div class="hide-mobile">
+          <h3 class="text-gold text-sm font-bold uppercase mb-3">Hours</h3>
+          <p class="text-sm text-blue-100/80">Mon – Fri: Standard hours</p>
+          <p class="text-sm text-blue-100/80 mt-1">Emergency 24/7</p>
+        </div>
+        <div>
+          <h3 class="text-gold text-xs lg:text-sm font-bold uppercase mb-2 lg:mb-3">Credentials</h3>
+          <p class="text-xs lg:text-sm text-blue-100/80" data-nap-license-public>Fully licensed, insured &amp; WSIB compliant</p>
+          <p class="text-xs text-blue-100/60 mt-2 lg:mt-4"><a href="admin.html" class="hover:text-gold">Admin</a></p>
+        </div>
+      </div>
+
+      <!-- Areas served — SEO links, compact in footer -->
+      <div id="areas" class="footer-embed border-t border-white/10 pt-5 mb-5">
+        <h3 class="text-gold text-xs font-bold uppercase mb-3">Areas We Serve</h3>
+        <nav class="footer-area-links flex flex-wrap gap-x-3 gap-y-2 text-xs sm:text-sm" aria-label="Service areas">
+          <a href="areas/ottawa.html" class="text-blue-100/80 hover:text-gold">Ottawa</a>
+          <span class="text-blue-100/30" aria-hidden="true">·</span>
+          <a href="areas/kanata.html" class="text-blue-100/80 hover:text-gold">Kanata</a>
+          <span class="text-blue-100/30" aria-hidden="true">·</span>
+          <a href="areas/nepean.html" class="text-blue-100/80 hover:text-gold">Nepean</a>
+          <span class="text-blue-100/30" aria-hidden="true">·</span>
+          <a href="areas/orleans.html" class="text-blue-100/80 hover:text-gold">Orléans</a>
+          <span class="text-blue-100/30" aria-hidden="true">·</span>
+          <a href="areas/glebe-westboro.html" class="text-blue-100/80 hover:text-gold">Glebe &amp; Westboro</a>
+          <span class="text-blue-100/30" aria-hidden="true">·</span>
+          <a href="areas/gatineau.html" class="text-blue-100/80 hover:text-gold">Gatineau</a>
+          <span class="text-blue-100/30" aria-hidden="true">·</span>
+          <a href="areas/index.html" class="text-gold hover:underline font-semibold">All areas →</a>
+        </nav>
+      </div>
+
+      <!-- FAQ — collapsible in footer -->
+      <div id="faq" class="footer-embed border-t border-white/10 pt-4 mb-5">
+        <button type="button" class="footer-embed-toggle w-full flex justify-between items-center text-left" data-target="footer-faq-panel" aria-expanded="false">
+          <span class="text-gold text-xs font-bold uppercase">FAQ</span>
+          <span class="footer-embed-chevron text-blue-200/60 text-xs">View questions ▾</span>
+        </button>
+        <div id="footer-faq-panel" class="footer-embed-panel footer-faq mt-4 max-w-3xl">
+          <div class="space-y-2" id="faq-list">
+            <div class="faq-item overflow-hidden rounded-lg border border-white/10 bg-white/5">
+              <button class="faq-trigger w-full flex justify-between items-center px-3 py-2.5 text-left font-semibold text-sm text-blue-100/90" aria-expanded="false">Are you a licensed electrician in Ottawa?</button>
+              <div class="faq-panel px-3 pb-3"><p class="text-blue-100/70 text-xs leading-relaxed">Yes. IMC Electric is fully ESA/ECRA licensed. We are electrical contractors Ottawa homeowners and businesses trust for code-compliant work.</p></div>
+            </div>
+            <div class="faq-item overflow-hidden rounded-lg border border-white/10 bg-white/5">
+              <button class="faq-trigger w-full flex justify-between items-center px-3 py-2.5 text-left font-semibold text-sm text-blue-100/90" aria-expanded="false">How much does whole home rewiring cost in Ottawa?</button>
+              <div class="faq-panel px-3 pb-3"><p class="text-blue-100/70 text-xs leading-relaxed">Cost varies by square footage, wiring age, and access. Contact us for a free, transparent quote with every line item explained.</p></div>
+            </div>
+            <div class="faq-item overflow-hidden rounded-lg border border-white/10 bg-white/5">
+              <button class="faq-trigger w-full flex justify-between items-center px-3 py-2.5 text-left font-semibold text-sm text-blue-100/90" aria-expanded="false">Do you install EV charging stations in Ottawa?</button>
+              <div class="faq-panel px-3 pb-3"><p class="text-blue-100/70 text-xs leading-relaxed">Yes — Level 2 home chargers and commercial EV installs with permits, panel assessment, and smart load management.</p></div>
+            </div>
+            <div class="faq-item overflow-hidden rounded-lg border border-white/10 bg-white/5">
+              <button class="faq-trigger w-full flex justify-between items-center px-3 py-2.5 text-left font-semibold text-sm text-blue-100/90" aria-expanded="false">Do you offer 24/7 emergency electrician service?</button>
+              <div class="faq-panel px-3 pb-3"><p class="text-blue-100/70 text-xs leading-relaxed">Yes — power outages, tripping breakers, and urgent faults. Call <a href="tel:+16136183477" class="text-gold font-semibold hover:underline">(613) 618-3477</a> any time.</p></div>
+            </div>
+            <div class="faq-item overflow-hidden rounded-lg border border-white/10 bg-white/5">
+              <button class="faq-trigger w-full flex justify-between items-center px-3 py-2.5 text-left font-semibold text-sm text-blue-100/90" aria-expanded="false">What areas do you serve?</button>
+              <div class="faq-panel px-3 pb-3"><p class="text-blue-100/70 text-xs leading-relaxed">Ottawa, Kanata, Nepean, Orléans, Glebe, Westboro, Gatineau, and communities within ~25 minutes. See <a href="#areas" class="text-gold hover:underline">areas we serve</a> above.</p></div>
+            </div>
+            <div class="faq-item overflow-hidden rounded-lg border border-white/10 bg-white/5">
+              <button class="faq-trigger w-full flex justify-between items-center px-3 py-2.5 text-left font-semibold text-sm text-blue-100/90" aria-expanded="false">How long does a panel upgrade take?</button>
+              <div class="faq-panel px-3 pb-3"><p class="text-blue-100/70 text-xs leading-relaxed">Most Ottawa panel replacements finish in one day, including ESA inspection coordination. Timeline confirmed at your free quote.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customer service — collapsible in footer -->
+      <div id="support" class="footer-embed border-t border-white/10 pt-4 mb-5">
+        <button type="button" class="footer-embed-toggle w-full flex justify-between items-center text-left" data-target="footer-support-panel" aria-expanded="false">
+          <span class="text-gold text-xs font-bold uppercase">Customer Service</span>
+          <span class="footer-embed-chevron text-blue-200/60 text-xs">Contact us ▾</span>
+        </button>
+        <div id="footer-support-panel" class="footer-embed-panel mt-4">
+          <p class="text-xs text-blue-100/60 mb-3">Billing, scheduling, or project questions — we reply by email.</p>
+          <form action="https://formsubmit.co/elkhalil86@gmail.com" method="POST" class="max-w-lg space-y-3">
+            <input type="hidden" name="_subject" value="IMC Electric — Customer Service Inquiry" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="form_type" value="customer_service" />
+            <div class="grid sm:grid-cols-2 gap-3">
+              <input name="name" required placeholder="Your name *" class="footer-form-input w-full px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-sm text-white placeholder-blue-200/50" />
+              <input type="email" name="email" required placeholder="Email *" class="footer-form-input w-full px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-sm text-white placeholder-blue-200/50" />
+            </div>
+            <textarea name="message" required rows="2" placeholder="How can we help? *" class="footer-form-input w-full px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-sm text-white placeholder-blue-200/50"></textarea>
+            <button type="submit" class="text-sm font-bold bg-gold hover:bg-gold-dark text-navy px-4 py-2 rounded-lg">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <p class="text-[10px] lg:text-xs text-blue-100/50 border-t border-white/10 pt-4 lg:pt-6">&copy; 2026 IMC Electric · Ottawa &amp; Gatineau</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/availability.js"></script>
+  <script src="js/google-reviews.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
